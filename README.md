@@ -1,16 +1,15 @@
-# gundetection
-Python computer vision prototype for real-time weapon detection from a webcam stream with false-positive filtering.
-# Weapon Detection Using Webcam
+# Weapon Detection Using Webcam (`gundetection`)
 
-This Python script uses OpenCV and a Haar cascade XML file (`cascade.xml`) to watch a live webcam feed and try to detect weapons.
+Python computer vision prototype for real-time weapon detection from a webcam stream using OpenCV Haar cascades (`cascade.xml`), with brightness gating and consecutive-frame filtering to reduce false positives.
 
-## Files in This Folder
-- `weapondet.py` – Main Python script that opens the webcam and runs detection.
-- `cascade.xml` – The trained Haar cascade file used for detection.
+## Repository Structure
+- `weapondet/weapondet.py` – Main Python script that opens the webcam and runs detection.
+- `weapondet/cascade.xml` – Trained Haar cascade XML classifier used for detection.
 - `requirements.txt` – Python packages needed to run the script.
 
 ## How to Run It
-1. Create a virtual environment and activate it.
-2. Install the required packages:
+
+1. **Clone the repository and move into the project folder:**
    ```bash
-   pip install -r requirements.txt
+   git clone [https://github.com/Rnadommmm/gundetection.git](https://github.com/Rnadommmm/gundetection.git)
+   cd gundetection
